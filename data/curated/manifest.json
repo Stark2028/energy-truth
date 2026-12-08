@@ -1,0 +1,46 @@
+{
+ "generated_at": "2026-10-11T08:30:06+00:00",
+ "compare_fy": "FY2024-25",
+ "ct_years": [
+  2023,
+  2024,
+  2025
+ ],
+ "ef": 0.727,
+ "ef_version": "V20_FY2023-24",
+ "companies": [
+  "NTPC",
+  "TATASTEEL",
+  "ULTRACEMCO",
+  "JSWSTEEL",
+  "ADANIPOWER",
+  "TATAPOWER",
+  "NLCINDIA",
+  "TORNTPOWER",
+  "CESC",
+  "JINDALSTEL",
+  "SAIL",
+  "NSLNISP",
+  "HINDALCO",
+  "VEDL",
+  "NATIONALUM",
+  "HINDZINC",
+  "AMBUJACEM",
+  "ACC",
+  "SHREECEM",
+  "RELIANCE",
+  "BPCL",
+  "HINDPETRO",
+  "GAIL",
+  "JSWENERGY",
+  "IOC",
+  "INDIACEMENTS"
+ ],
+ "counts": {
+  "assets": 728,
+  "evidence": 564,
+  "estimates": 46,
+  "alerts": 13
+ },
+ "updated_at": "2026-10-11T08:49:43+00:00"
+}
